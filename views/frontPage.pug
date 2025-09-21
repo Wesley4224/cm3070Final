@@ -1,0 +1,26 @@
+extends starter
+
+block content
+    .container.mt-4
+        #usersGrid.row.g-4
+            each user in users
+                .col-md-4.bm-4.user-card
+                    .card
+                        .card-body
+                            .d-flex.align-items-center.justify-content-center
+                                img.user-icon(src=`/icons/${user.icon}` alt=`Icon for ${user.displayName}`)
+                                a.card-title.mb-0.ml-2.link(href=`/user/${user._id}`)= user.displayName
+                            p.card-text.mt-4
+                                | #{user.bio}
+                            p.card-text.mt-4
+                                | You can reach #{user.displayName} at #{user.email}
+
+                            - var validNames = [];
+                            - for (const [key, value] of Object.entries(user.culturalNames)){
+                            -   if(value !== ""){
+                            -       validNames.push(value);
+                            -   }
+                            -}
+                            if validNames.length
+                                p.card-text.mt-2
+                                    | #{user.displayName} also goes by #{validNames[0]}

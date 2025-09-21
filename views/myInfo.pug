@@ -1,0 +1,43 @@
+extends starter
+
+mixin createFields(label, labelText, width, data)
+    .mb-3.d-flex.align-items-center
+        label.form-label(for=label, style=`width: ${width}; margin-right: 10px`) #{labelText}
+        input.form-control(id=label, name=label, value=data)
+
+block content
+    .container.mt-5
+        h1.d-flex.align-items-center
+            img.user-icon(src=`/icons/${user.icon}`, alt='User Icon')
+            | #{user.displayName}
+        
+        form.submit-user-data(action='/myInfo/update' method='POST')
+            +createFields('displayName', 'Display Name: ', 125, user.displayName)
+            +createFields('legalName', 'Legal Name: ', 115, user.legalName)
+            +createFields('professionalName', 'Professional Name: ', 170, user.professionalName)
+            +createFields('onlineName', 'Online Name: ', 115, user.onlineName)
+            +createFields('nickName', 'Nickname: ', 90, user.nickName)
+            +createFields('icelandic', 'Icelandic Name: ', 140, user.culturalNames.icelandic)
+            +createFields('latin', 'Latin Name: ', 115, user.culturalNames.latin)
+            +createFields('thai', 'Thai Name: ', 100, user.culturalNames.thai)
+            +createFields('arabic', 'Arabic Name: ', 130, user.culturalNames.arabic)
+            +createFields('indian', 'Indian Name: ', 120, user.culturalNames.indian)
+            +createFields('email', 'Email: ', 60, user.email)
+            +createFields('bio', 'Bio: ', 40, user.bio)
+            
+            button.btn.btn-primary(type='submit') Save
+
+        form.form-submit-user-password-change(method='POST')
+            .mb-3
+                label.form-label(for='current-password') Current Password
+                input.form-control#current-password(type='password', name='password', required)
+            .mb-3
+                label.form-label(for='new-password') New Password
+                input.form-control#new-password(type='password',name='newPassword',  required)
+            .mb-3
+                label.form-label(for='new-password-confirm') Confirm New Password
+                input.form-control#new-password-confirm(type='password', name='newPasswordConfirm', required)
+            button.btn.btn-primary.btn-save-password(type='submit') Update Password
+
+        form.delete-user-account(action='/myInfo/delete' method='POST'  onsubmit="return confirm('Please confirm you want to delete your account.');")
+            button.btn.btn-danger(type='submit') Delete Account

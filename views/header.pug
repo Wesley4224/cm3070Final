@@ -1,0 +1,16 @@
+header
+    nav.navbar.navbar-expand-lg.navbar-dark.bg-dark
+        .container-fluid
+            a.navbar-brand(href='/') HOME   
+            ul.navbar-nav.ma-auto
+                if user
+                    li.nav-item
+                        a.nav-link.active.logout(href='/logout') Log Out
+                    li.nav-item
+                        a.nav-link(href='/myInfo')= user.displayName
+                else
+                    li.nav-item
+                        a.nav-link.active(href='/login') Log In
+                    li.nav-item
+                        a.nav-link.signup(href='/signup') Sign Up
+                    

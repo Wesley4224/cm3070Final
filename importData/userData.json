@@ -1,0 +1,302 @@
+[
+  {
+    "displayName": "Björn Einarsson",
+    "legalName": "Björn Einarsson",
+    "professionalName": "B. Einarsson",
+    "onlineName": "BjornE",
+    "nickName": "Bjossi",
+    "culturalNames": {
+      "icelandic": "Björn Einarsson",
+      "latin": "",
+      "thai": "",
+      "arabic": "",
+      "indian": ""
+    },
+    "bio": "Björn is a marine biologist from Reykjavik, passionate about ocean conservation.",
+    "icon": "icon-5.png",
+    "email": "bjorn.einarsson@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Sigríður Jónsdóttir",
+    "legalName": "Sigríður Jónsdóttir",
+    "professionalName": "S. Jónsdóttir MSc",
+    "onlineName": "SigridurJ",
+    "nickName": "Sigga",
+    "culturalNames": {
+      "icelandic": "Sigríður Jónsdóttir",
+      "latin": "",
+      "thai": "",
+      "arabic": "",
+      "indian": ""
+    },
+    "bio": "Sigríður is a linguist studying Old Norse and modern Icelandic dialects.",
+    "icon": "icon-10.png",
+    "email": "sigridur.jonsdottir@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Magnús Guðmundsson",
+    "legalName": "Magnús Guðmundsson",
+    "professionalName": "M. Guðmundsson PhD",
+    "onlineName": "MagnusG",
+    "nickName": "Maggi",
+    "culturalNames": {
+      "icelandic": "Magnús Guðmundsson",
+      "latin": "",
+      "thai": "",
+      "arabic": "",
+      "indian": ""
+    },
+    "bio": "Magnús is a historian focusing on medieval Icelandic sagas and manuscripts.",
+    "icon": "icon-7.png",
+    "email": "magnus.gudmundsson@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Gaius Julius",
+    "legalName": "Gaius Julius Caesar",
+    "professionalName": "G. J. Caesar",
+    "onlineName": "GaiusJ",
+    "nickName": "Caesar",
+    "culturalNames": {
+      "icelandic": "",
+      "latin": "Gaius Julius Caesar",
+      "thai": "",
+      "arabic": "",
+      "indian": ""
+    },
+    "bio": "Gaius is a scholar of classical Roman history and literature.",
+    "icon": "icon-11.png",
+    "email": "gaius.julius@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Marcus Tullius",
+    "legalName": "Marcus Tullius Cicero",
+    "professionalName": "M. T. Cicero",
+    "onlineName": "MarcusT",
+    "nickName": "Cicero",
+    "culturalNames": {
+      "icelandic": "",
+      "latin": "Marcus Tullius Cicero",
+      "thai": "",
+      "arabic": "",
+      "indian": ""
+    },
+    "bio": "Marcus is a lawyer and philosopher, specializing in rhetoric and ethics.",
+    "icon": "icon-13.png",
+    "email": "marcus.tullius@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Lucius Annaeus",
+    "legalName": "Lucius Annaeus Seneca",
+    "professionalName": "L. A. Seneca",
+    "onlineName": "LuciusA",
+    "nickName": "Seneca",
+    "culturalNames": {
+      "icelandic": "",
+      "latin": "Lucius Annaeus Seneca",
+      "thai": "",
+      "arabic": "",
+      "indian": ""
+    },
+    "bio": "Lucius is a philosopher and writer, focused on Stoic teachings and moral guidance.",
+    "icon": "icon-1.png",
+    "email": "lucius.annaeus@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Somchai Prasert",
+    "legalName": "Somchai Anurak Prasertkarn",
+    "professionalName": "S. A. Prasertkarn",
+    "onlineName": "SomchaiP",
+    "nickName": "Chai",
+    "culturalNames": {
+      "icelandic": "",
+      "latin": "",
+      "thai": "สมชาย อนุรักษ์ ประเสริฐการ",
+      "arabic": "",
+      "indian": ""
+    },
+    "bio": "Somchai is a software engineer from Bangkok with a passion for Thai history.",
+    "icon": "icon-8.png",
+    "email": "somchai.prasert@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Napat Charoen",
+    "legalName": "Napat Kittisak Charoenphol",
+    "professionalName": "N. K. Charoenphol",
+    "onlineName": "NapatC",
+    "nickName": "Pat",
+    "culturalNames": {
+      "icelandic": "",
+      "latin": "",
+      "thai": "นพัทธ์ กิตติศักดิ์ เจริญผล",
+      "arabic": "",
+      "indian": ""
+    },
+    "bio": "Napat is a graphic designer in Chiang Mai, specializing in Thai art and culture.",
+    "icon": "icon-4.png",
+    "email": "napat.charoen@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Pimchanok Sukjai",
+    "legalName": "Pimchanok Anong Sukjaiboon",
+    "professionalName": "P. A. Sukjaiboon",
+    "onlineName": "PimC",
+    "nickName": "Pim",
+    "culturalNames": {
+      "icelandic": "",
+      "latin": "",
+      "thai": "พิมพ์ชนก อนงค์ สุขใจบุญ",
+      "arabic": "",
+      "indian": ""
+    },
+    "bio": "Pimchanok is a linguist from Phuket studying Thai dialects and regional languages.",
+    "icon": "icon-2.png",
+    "email": "pimchanok.sukjai@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Ahmed Al-Farouq",
+    "legalName": "Ahmed Khalid Al-Farouq",
+    "professionalName": "A. K. Al-Farouq",
+    "onlineName": "AhmedF",
+    "nickName": "Ami",
+    "culturalNames": {
+      "icelandic": "",
+      "latin": "",
+      "thai": "",
+      "arabic": "أحمد خالد الفاروق",
+      "indian": ""
+    },
+    "bio": "Ahmed is a historian from Cairo specializing in Middle Eastern history.",
+    "icon": "icon-9.png",
+    "email": "ahmed.alfarouq@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Fatima Al-Mansouri",
+    "legalName": "Fatima Rashid Al-Mansouri",
+    "professionalName": "F. R. Al-Mansouri",
+    "onlineName": "FatimaM",
+    "nickName": "Fati",
+    "culturalNames": {
+      "icelandic": "",
+      "latin": "",
+      "thai": "",
+      "arabic": "فاطمة راشد المنصوري",
+      "indian": ""
+    },
+    "bio": "Fatima is a political analyst based in Dubai specializing in Gulf region studies.",
+    "icon": "icon-8.png",
+    "email": "fatima.almansouri@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Omar Al-Hakim",
+    "legalName": "Omar Ibrahim Al-Hakim",
+    "professionalName": "O. I. Al-Hakim",
+    "onlineName": "OmarH",
+    "nickName": "Omi",
+    "culturalNames": {
+      "icelandic": "",
+      "latin": "",
+      "thai": "",
+      "arabic": "عمر إبراهيم الحكيم",
+      "indian": ""
+    },
+    "bio": "Omar is a software engineer from Amman specializing in Arabic computational linguistics.",
+    "icon": "icon-12.png",
+    "email": "omar.alhakim@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Aarav Sharma",
+    "legalName": "Aarav Ramesh Sharma",
+    "professionalName": "A. R. Sharma",
+    "onlineName": "AaravS",
+    "nickName": "Aaru",
+    "culturalNames": {
+      "icelandic": "",
+      "latin": "",
+      "thai": "",
+      "arabic": "",
+      "indian": "आरव रमेश शर्मा"
+    },
+    "bio": "Aarav is a software engineer from Mumbai with a passion for Indian classical music.",
+    "icon": "icon-5.png",
+    "email": "aarav.sharma@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Saanvi Iyer",
+    "legalName": "Saanvi Rajesh Iyer",
+    "professionalName": "S. R. Iyer",
+    "onlineName": "SaanviI",
+    "nickName": "Saan",
+    "culturalNames": {
+      "icelandic": "",
+      "latin": "",
+      "thai": "",
+      "arabic": "",
+      "indian": "सान्वी राजेश अय्यर"
+    },
+    "bio": "Saanvi is a linguist from Chennai specializing in Dravidian languages and literature.",
+    "icon": "icon-6.png",
+    "email": "saanvi.iyer@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  },
+  {
+    "displayName": "Rohan Patel",
+    "legalName": "Rohan Kishore Patel",
+    "professionalName": "R. K. Patel",
+    "onlineName": "RohanP",
+    "nickName": "Roh",
+    "culturalNames": {
+      "icelandic": "",
+      "latin": "",
+      "thai": "",
+      "arabic": "",
+      "indian": "रोहन किशोर पटेल"
+    },
+    "bio": "Rohan is an entrepreneur from Ahmedabad with a focus on technology startups.",
+    "icon": "icon-8.png",
+    "email": "rohan.patel@example.com",
+    "role": "user",
+    "password": "password1234",
+    "passwordConfirm": "password1234"
+  }
+]
